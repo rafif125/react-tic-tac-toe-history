@@ -10,7 +10,7 @@ function Square(){
   return <button className="square" onClick={handleClick}>{value}</button>;
 }
 
-function Board() {
+export default function Board() {
   return (
     <div className = "board">
       <Square />
@@ -25,5 +25,3 @@ function Board() {
     </div>
   )
 }
-
-export default Board
