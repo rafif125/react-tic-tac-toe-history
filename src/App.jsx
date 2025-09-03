@@ -1,10 +1,16 @@
-// import { useState } from 'react'
+import { useState } from 'react'
 
 function Square(){
-  return <button className="square">X</button>;
+  const [value, setValue] = useState('')
+
+  function handleClick() {
+    setValue('X');
+  }
+
+  return <button className="square" onClick={handleClick}>{value}</button>;
 }
 
-function App() {
+function Board() {
   return (
     <div className = "board">
       <Square />
@@ -20,4 +26,4 @@ function App() {
   )
 }
 
-export default App
+export default Board
