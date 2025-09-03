@@ -10,11 +10,8 @@ export default function Board() {
   
   function handleClick(i) {
     const nextSquares = squares.slice();
-    if(xIsNext) {
-      nextSquares[i] = 'X';
-    } else{
-      nextSquares[i] = 'O';
-    }
+    
+    nextSquares[i] = (xIsNext) ? 'X' : 'O';
     setSquares(nextSquares);
     setXIsNext(!xIsNext);
   }
