@@ -61,5 +61,10 @@ function calculateWinner(squares) {
     if(squares[a] && squares[a] === squares[b] && squares[a] === squares[c])
       return squares[a];
   }
+
+  if (squares.every(Boolean)) {
+    return '-';
+  }
+
   return false
 }
